@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Misión Salud - Doctor Osito</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="efecto-estrellas"></div>
+
+  <div class="wrapper">
+    <div class="mascota">
+      <img src="./img/Doctor Osito.png" alt="Doctor Osito" />
+      <div class="globo-dialogo">
+        ¡Hola aventurero! Soy <strong>Doctor Osito 🧸</strong><br>
+        ¿Listo para una misión de salud mágica?
+      </div>
+    </div>
+
+    <form id="form-aventura">
+      <h2>¡Bienvenido a la Misión Salud! 🧭💫</h2>
+      <p>Responde estos campos mágicos para desbloquear tu credencial de explorador ✨</p>
+
+      <div class="input-box">
+        <input type="text" id="nombre" name="nombre" placeholder="🧙 ¿Cómo te llamas, valiente?" required />
+        <div class="logro">🌟 ¡Nombre mágico confirmado!</div>
+      </div>
+
+      <div class="input-box">
+        <input type="text" id="apellido" placeholder="🧬 ¿Cuál es tu apellido fantástico?" required />
+        <div class="logro">🌈 ¡Perfecto!</div>
+      </div>
+
+      <div class="input-box">
+        <select id="documento" required>
+          <option value="">📖 Elige tu documento de héroe</option>
+          <option value="Registro">🧾 Registro civil</option>
+          <option value="Tarjeta">🪪 Tarjeta de identidad</option>
+          <option value="Otro">🌀 Otro</option>
+        </select>
+        <div class="logro">💥 ¡Buen trabajo!</div>
+      </div>
+
+      <div class="input-box">
+        <input type="text" id="numero" placeholder="🔐 ¿Tu número secreto?" required />
+        <div class="logro">✨ ¡Código mágico aceptado!</div>
+      </div>
+
+      <div class="input-box">
+        <input type="text" id="sala" placeholder="🗺️ ¿En qué sala estás explorando?" required />
+        <div class="logro">📍 ¡Ubicación recibida!</div>
+      </div>
+
+      <div class="input-box">
+        <input type="text" id="ayuda" placeholder="🛠️ ¿Qué ayuda necesitas?" required />
+        <div class="logro">🎯 ¡Misión registrada!</div>
+      </div>
+
+      <button type="submit" class="btn">🚀 ¡Vamos, Doctor Osito!</button>
+    </form>
+  </div>
+
+  <div class="emojis-bg">⚡️🧪🧸🌈🍭</div>
+
+  <!-- Script al final para asegurar carga de elementos -->
+  <script src="./script.js"></script>
+</body>
+</html>
